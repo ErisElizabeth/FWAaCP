@@ -1,0 +1,351 @@
+:root {
+  --cream: #fff7ec;
+  --ink: #221b18;
+  --red: #a80000;
+  --red-dark: #4f0505;
+  --gold: #ffd166;
+  --panel-dark: rgba(0, 0, 0, 0.54);
+  --panel-light: rgba(255, 247, 236, 0.95);
+  --shadow: rgba(0, 0, 0, 0.58);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  line-height: 1.55;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+.site-header {
+  width: min(100%, 1080px);
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.nav-button {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.7rem 1rem;
+  border: 2px solid currentColor;
+  border-radius: 8px;
+  background: rgba(255, 247, 236, 0.92);
+  color: var(--red-dark);
+  font-weight: 800;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+  box-shadow: 0 0.45rem 1rem rgba(0, 0, 0, 0.22);
+}
+
+.nav-button:hover,
+.nav-button:focus-visible {
+  background: var(--gold);
+  color: var(--ink);
+}
+
+.home-page,
+.gallery-page {
+  color: var(--cream);
+  background: var(--red);
+  position: relative;
+  isolation: isolate;
+}
+
+.home-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url("assets/betterDeadThanRed.jfif");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  opacity: 0.62;
+  z-index: -2;
+}
+
+.home-page::after,
+.gallery-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(rgba(0, 0, 0, 0.38), rgba(0, 0, 0, 0.58));
+  z-index: -1;
+}
+
+.home-page main {
+  width: min(100%, 900px);
+  margin: 0 auto;
+  padding: 0 1rem 1.5rem;
+}
+
+.hero,
+.content-panel {
+  border-radius: 8px;
+  background: var(--panel-dark);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(3px);
+}
+
+.hero {
+  margin: 0 auto 1rem;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0 0 1rem;
+  font-size: 3rem;
+  line-height: 1;
+  text-shadow: 0 0.15rem 0.5rem var(--shadow);
+}
+
+.hero p {
+  margin: 0.75rem 0;
+  font-size: 1.15rem;
+  text-shadow: 0 0.1rem 0.35rem var(--shadow);
+}
+
+.content-panel {
+  padding: 1.5rem;
+  text-align: left;
+}
+
+.content-panel h2 {
+  margin: 1.1rem 0 0.55rem;
+  font-size: 1.35rem;
+  line-height: 1.2;
+}
+
+.content-panel p {
+  margin: 0.75rem 0;
+  font-size: 1.08rem;
+}
+
+.content-panel ol {
+  margin: 1rem 0 1.25rem;
+  padding-left: 1.5rem;
+  text-align: left;
+}
+
+.content-panel li,
+.research-paper li {
+  margin: 0.45rem 0;
+  text-align: left;
+}
+
+.site-footer {
+  width: min(100% - 2rem, 900px);
+  margin: auto auto 1rem;
+  padding: 1rem;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.38);
+  color: rgba(255, 247, 236, 0.9);
+  text-align: center;
+  text-shadow: 0 0.1rem 0.25rem var(--shadow);
+}
+
+.site-footer p {
+  margin: 0 0 0.25rem;
+}
+
+.paper-page {
+  color: var(--ink);
+  background: #f4eadb;
+}
+
+.paper-page .site-header {
+  padding-bottom: 0;
+}
+
+.paper-page main {
+  width: min(100%, 980px);
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.research-paper {
+  padding: 1.25rem;
+  border-radius: 8px;
+  background: var(--panel-light);
+  box-shadow: 0 0.75rem 2rem rgba(60, 24, 18, 0.18);
+}
+
+.research-paper h1,
+.research-paper h2,
+.research-paper h3 {
+  line-height: 1.2;
+}
+
+.research-paper h1 {
+  margin: 0 0 1.25rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2rem;
+}
+
+.research-paper h2 {
+  font-size: 1.4rem;
+}
+
+.research-paper h3 {
+  margin-top: 1.6rem;
+  font-size: 1.15rem;
+}
+
+.research-paper p {
+  margin: 0.85rem 0;
+}
+
+.research-paper ol,
+.research-paper ul {
+  padding-left: 1.4rem;
+}
+
+.research-paper hr {
+  border: 0;
+  border-top: 1px solid rgba(34, 27, 24, 0.22);
+  margin: 1.5rem 0;
+}
+
+.gallery-page {
+  min-height: 100vh;
+}
+
+.gallery-main {
+  width: min(100%, 1080px);
+  margin: 0 auto;
+  padding: 0 1rem 1.5rem;
+}
+
+.gallery-intro {
+  margin: 0 auto 1rem;
+  text-align: center;
+}
+
+.gallery-intro h2 {
+  max-width: 920px;
+  margin: 0 auto;
+  font-size: 1.9rem;
+  line-height: 1.08;
+  text-shadow: 0 0.15rem 0.5rem var(--shadow);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.gallery-grid img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border: 3px solid rgba(255, 247, 236, 0.9);
+  border-radius: 8px;
+  object-fit: cover;
+  background: rgba(0, 0, 0, 0.35);
+  box-shadow: 0 0.75rem 1.6rem rgba(0, 0, 0, 0.3);
+}
+
+@media (min-width: 720px) {
+  .site-header {
+    padding: 1.25rem 1.5rem;
+  }
+
+  .home-page main {
+    padding: 0 1.5rem 2rem;
+  }
+
+  .hero {
+    padding: 2rem;
+  }
+
+  .hero h1 {
+    font-size: 5rem;
+  }
+
+  .hero p {
+    font-size: 1.3rem;
+  }
+
+  .content-panel {
+    padding: 2rem;
+  }
+
+  .content-panel h2 {
+    font-size: 1.55rem;
+  }
+
+  .paper-page main,
+  .gallery-main {
+    padding: 1.5rem;
+  }
+
+  .research-paper {
+    padding: 2rem;
+  }
+
+  .research-paper h1 {
+    font-size: 2.45rem;
+  }
+
+  .gallery-intro h2 {
+    font-size: 2.6rem;
+  }
+
+  .gallery-grid {
+    gap: 1.25rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .site-nav {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .nav-button {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+
+  .gallery-intro h2 {
+    font-size: 1.55rem;
+  }
+}
