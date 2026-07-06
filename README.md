@@ -10,4 +10,4 @@ When we launch explosives in residential areas, the impact extends far beyond a 
 - **Young Children and the Elderly:** The prolonged disruption of sleep cycles affects cognitive function, physical health, and emotional regulation, placing an unfair burden on parents, caregivers, and our older neighbors.
 - **The Working Public:** Many people work demanding, high-stakes, or physically grueling jobs that require absolute precision. Enforced sleep deprivation from multi-night pyrotechnics creates genuine safety hazards and physical exhaustion for those who don't have the luxury of a standard holiday schedule.
 
-This project was born out of the frustration of being kept awake for nights on end. Please be considerate of your neighbors—you never know who is suffering in silence next door.
+This project was born out of the frustration of being kept awake for nights on end. Please be considerate of your neighbors: you never know who is suffering in silence next door.
